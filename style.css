@@ -1,0 +1,19 @@
+@media (max-width: 600px)
+header{
+    text-align: center;
+    background-color:lightblue;
+}
+section.information{
+    text-align: center;
+    background-color:lightgreen;
+    color:darkblue;
+}
+section.skills{
+    text-align: center;
+    background-color:lightyellow;
+}
+footer{
+    text-align: center;
+    color:white;
+    background-color:black;
+    }
